@@ -3,6 +3,8 @@
 // The picture is committed as entry.png beside this file; the program
 // validates it against the gate (whole PNG, 1024x1024, at most 1 MiB)
 // and copies it byte-for-byte, so both grader runs are identical.
+// Scene: one golden retriever, one raised paw of denial, one gutted
+// teal sofa — the fluff is the evidence, the eyes are the alibi.
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
